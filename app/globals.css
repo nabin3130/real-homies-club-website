@@ -1736,19 +1736,29 @@ main {
   object-fit: cover;
 }
 
+.work-tile-image--logo {
+  background: #fff;
+}
+
+.work-tile-image--logo img {
+  object-fit: contain;
+  padding: clamp(24px, 5vw, 72px);
+  filter: brightness(9) invert(1);
+}
+
 .work-tile:nth-child(1) .work-tile-image img {
   object-position: left center;
 }
 
-.work-tile:nth-child(2) .work-tile-image img {
+.work-tile:nth-child(3) .work-tile-image img {
   object-position: center center;
 }
 
-.work-tile:nth-child(3) .work-tile-image img {
+.work-tile:nth-child(4) .work-tile-image img {
   object-position: center top;
 }
 
-.work-tile:nth-child(4) .work-tile-image img {
+.work-tile:nth-child(5) .work-tile-image img {
   object-position: center center;
 }
 

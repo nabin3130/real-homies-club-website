@@ -25,7 +25,7 @@ const structuredData = {
       sameAs: [
         "https://www.tiktok.com/@realhomiesclub",
         "https://www.youtube.com/@realhomiesclub",
-        "https://www.instagram.com/realhomiesclub",
+        "https://www.instagram.com/realhomi3sclub",
         "https://x.com/real_BD_2025",
       ],
     },

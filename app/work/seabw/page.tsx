@@ -47,7 +47,7 @@ const socialLinks = [
   },
   {
     label: "Instagram",
-    href: "https://www.instagram.com/realhomiesclub",
+    href: "https://www.instagram.com/realhomi3sclub",
   },
   {
     label: "X",

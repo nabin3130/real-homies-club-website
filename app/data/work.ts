@@ -6,7 +6,7 @@ export type WorkItem = {
   date: string;
   image: string | null;
   imageAlt: string;
-  imageFit?: "cover" | "contain";
+  imageFit?: "cover" | "contain" | "logo";
   externalUrl?: string;
   internalUrl?: string;
   showDetail?: boolean;
@@ -22,6 +22,17 @@ export const workItems: WorkItem[] = [
     image: "/work-gwdc-2026.png",
     imageAlt: "GWDC 2026 key visual",
     imageFit: "contain",
+  },
+  {
+    title: "muShenzhen",
+    officialTitle: "muShenzhen",
+    type: "Media Partner",
+    location: "Shenzhen",
+    date: "Dec 2026",
+    image: "/logos/mu-shenzhen.webp",
+    imageAlt: "muShenzhen logo",
+    imageFit: "logo",
+    externalUrl: "https://mushenzhen.xyz/",
   },
   {
     title: "WalletConnect",

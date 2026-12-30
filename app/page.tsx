@@ -519,7 +519,7 @@ export default function Home() {
           </a>
 
           <a
-            href="https://www.instagram.com/realhomiesclub"
+            href="https://www.instagram.com/realhomi3sclub"
             target="_blank"
             rel="noopener noreferrer"
           >
