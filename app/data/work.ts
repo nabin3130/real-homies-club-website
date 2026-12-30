@@ -14,16 +14,6 @@ export type WorkItem = {
 
 export const workItems: WorkItem[] = [
   {
-    title: "GWDC",
-    officialTitle: "GWDC 2026",
-    type: "Media Partner",
-    location: "Seoul",
-    date: "Sep 2026",
-    image: "/work-gwdc-2026.png",
-    imageAlt: "GWDC 2026 key visual",
-    imageFit: "contain",
-  },
-  {
     title: "muShenzhen",
     officialTitle: "muShenzhen",
     type: "Media Partner",
@@ -33,6 +23,16 @@ export const workItems: WorkItem[] = [
     imageAlt: "muShenzhen logo",
     imageFit: "logo",
     externalUrl: "https://mushenzhen.xyz/",
+  },
+  {
+    title: "GWDC",
+    officialTitle: "GWDC 2026",
+    type: "Media Partner",
+    location: "Seoul",
+    date: "Sep 2026",
+    image: "/work-gwdc-2026.png",
+    imageAlt: "GWDC 2026 key visual",
+    imageFit: "contain",
   },
   {
     title: "WalletConnect",

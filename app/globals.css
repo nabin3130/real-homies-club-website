@@ -1746,7 +1746,7 @@ main {
   filter: brightness(9) invert(1);
 }
 
-.work-tile:nth-child(1) .work-tile-image img {
+.work-tile:nth-child(2) .work-tile-image img {
   object-position: left center;
 }
 
