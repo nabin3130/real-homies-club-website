@@ -5,9 +5,9 @@ import "./globals.css";
 
 const siteName = "real homies club";
 const siteUrl = "https://rea1homies.com";
-const siteTitle = "real homies club | people behind tech";
+const siteTitle = "real homies club | Crypto, AI & Tech Media";
 const siteDescription =
-  "Real conversations with the people building what's next in crypto, AI, and tech.";
+  "Independent media and event studio covering crypto, AI, and tech through interviews, events, and stories.";
 const organizationId = `${siteUrl}/#organization`;
 const websiteId = `${siteUrl}/#website`;
 
