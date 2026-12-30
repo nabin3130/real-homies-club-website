@@ -2442,3 +2442,49 @@ html {
     display: none;
   }
 }
+
+/* Compact work portfolio */
+.work-tile-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 48px 24px;
+}
+
+.work-tile-image { border-radius: 12px; }
+
+.work-tile-image--logo img {
+  padding: clamp(16px, 3vw, 40px);
+}
+
+.work-tile-copy { padding-top: 16px; }
+
+.work-tile-copy h3 {
+  margin-bottom: 8px;
+  font-size: clamp(22px, 2vw, 27px);
+}
+
+.work-tile-copy p {
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+@media (max-width: 900px) {
+  .work-tile-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 36px 20px;
+  }
+}
+
+@media (max-width: 560px) {
+  .work-tile-grid { gap: 28px 12px; }
+  .work-tile-image { border-radius: 10px; }
+  .work-tile-copy { padding-top: 12px; }
+  .work-tile-copy h3 {
+    margin-bottom: 6px;
+    font-size: clamp(16px, 4.6vw, 20px);
+  }
+  .work-tile-copy p { font-size: 12px; }
+}
+
+@media (max-width: 340px) {
+  .work-tile-grid { grid-template-columns: 1fr; }
+}
