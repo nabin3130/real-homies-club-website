@@ -40,7 +40,7 @@ const workItems = [
   {
     number: "01",
     category: "CONFERENCE MEDIA",
-    title: "Stories from where Web3 happens.",
+    title: "Stories from where tech happens.",
     description:
       "On-site conversations with founders, builders, and ecosystem teams.",
     cta: "View conference work",
@@ -58,7 +58,7 @@ const workItems = [
   {
     number: "03",
     category: "MEDIA BRAND",
-    title: "Web3 stories, made for the feed.",
+    title: "Tech stories, made for the feed.",
     description:
       "Short-form interviews and social content featuring the people behind the ideas.",
     cta: "Watch our content",
@@ -328,8 +328,8 @@ export default function Home() {
             </h1>
 
             <p className="hero-description">
-              An independent media and event studio built around people,
-              conversations, and ideas.
+              An independent media and event studio exploring crypto, AI, and tech
+              through people, conversations, and ideas.
             </p>
           </div>
 
@@ -454,7 +454,7 @@ export default function Home() {
         <div className="featured-conversation-footer">
           <p className="featured-teams-note">
             Conversations captured at conferences, events, and community
-            gatherings across Web3.
+            gatherings.
           </p>
 
           <a

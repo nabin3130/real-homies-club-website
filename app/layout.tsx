@@ -7,7 +7,7 @@ const siteName = "real homies club";
 const siteUrl = "https://rea1homies.com";
 const siteTitle = "real homies club | people behind tech";
 const siteDescription =
-  "Real conversations with the people building what's next.";
+  "Real conversations with the people building what's next in crypto, AI, and tech.";
 const organizationId = `${siteUrl}/#organization`;
 const websiteId = `${siteUrl}/#website`;
 
